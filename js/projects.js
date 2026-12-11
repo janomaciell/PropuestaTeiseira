@@ -24,7 +24,7 @@ export function projectCard(project, index, { width = 900 } = {}) {
     : el('span', { class: 'tag', text: project.estado });
 
   return el('article', { class: 'project-card', dataset: { tipologia: project.tipologia, estado: project.estado } }, [
-    el('a', { class: 'project-card__link', href: projectUrl(project), 'aria-label': `${project.titulo}, ${project.localidad}`, 'data-cursor': true }, [
+    el('a', { class: 'project-card__link', href: projectUrl(project), 'data-cursor': true }, [
       el('div', { class: 'media project-card__media' }, [
         el('img', { src: imgUrl(project.portada, width), alt: project.portadaAlt, width: '900', height: '1125', loading: 'lazy', decoding: 'async' }),
       ]),

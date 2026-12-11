@@ -122,9 +122,9 @@ async function renderFees(obra) {
   qs('[data-fees-bar]').style.width = `${total ? (paid / total) * 100 : 0}%`;
   qs('[data-fees]').replaceChildren(...fees.map((fee) => el('tr', {}, [
     el('td', { text: fee.concepto }),
-    el('td', { text: formatDate(fee.vencimiento) }),
-    el('td', { class: 'num-cell', text: formatMoney(fee.monto) }),
-    el('td', {}, [el('span', { class: `status status--${fee.estado}`, text: fee.estado })]),
+    el('td', { dataset: { label: 'Vence' }, text: formatDate(fee.vencimiento) }),
+    el('td', { class: 'num-cell', dataset: { label: 'Monto' }, text: formatMoney(fee.monto) }),
+    el('td', { dataset: { label: 'Estado' } }, [el('span', { class: `status status--${fee.estado}`, text: fee.estado })]),
   ])));
 }
 

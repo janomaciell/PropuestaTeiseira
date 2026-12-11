@@ -82,7 +82,7 @@ Servidor estático en la raíz (los ES modules no funcionan con `file://`):
 - [x] Etapa 2: proyectos (filtros con Flip), ficha con rótulo y lightbox, estudio (carruseles "Conocé a…" + timeline), servicios (diagrama de proceso), contacto (sedes con mapa + formulario validado que guarda en localStorage).
 - [x] Etapa 3: portal del cliente (login demo cliente/goleta2026, sesión en sessionStorage; lee la obra con `portalUsuario` desde el store: etapas, fotos, documentos, hitos, honorarios y mensajes).
 - [x] Etapa 4: panel (/panel, login demo estudio/tc2026, router por hash, filtro global por sede): dashboard con KPIs y gráfico SVG, CRUD de obras con fotos comprimidas a dataURL y mensajes (se ven en el portal), kanban de consultas con drag por Pointer Events + selector accesible, portfolio (publicar/destacar/ordenar), agenda semanal, honorarios, "Restablecer demo".
-- [ ] Etapa 5: pulido y responsive
+- [x] Etapa 5: pulido responsive (390/768/1440 + oscuro). Tabla de honorarios en tarjetas en celular, filas de obras apiladas, KPI de montos sin desborde, pasos del proceso con contraste AA. Lighthouse móvil local (home): 90 / 96+ / 100 / 100.
 - [ ] Etapa 6: deploy
 
 ## Próximos pasos
