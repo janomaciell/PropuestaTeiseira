@@ -41,3 +41,12 @@ export const NAV = [
 
 export const whatsappUrl = (texto = 'Hola, quiero hacer una consulta sobre un proyecto.') =>
   `https://wa.me/${SITE.whatsapp.numero}?text=${encodeURIComponent(texto)}`;
+
+export const ETAPAS = ['Anteproyecto', 'Proyecto', 'Trámite municipal', 'Obra', 'Entregada'];
+
+// Credenciales de la DEMO. En producción esto vive en un backend con
+// contraseñas hasheadas y sesiones seguras: nunca en el front.
+export const DEMO_USERS = {
+  portal: { usuario: 'cliente', clave: 'goleta2026' },
+  panel: { usuario: 'estudio', clave: 'tc2026' },
+};

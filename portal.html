@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Portal de clientes · Teisceira + Claverie</title>
+  <meta name="description" content="Seguí el avance de tu obra: etapas, fotos, documentos, hitos y mensajes con el estudio.">
+  <meta name="theme-color" content="#333333">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Portal de clientes · Teisceira + Claverie">
+  <meta property="og:description" content="Seguí el avance de tu obra: etapas, fotos, documentos, hitos y mensajes con el estudio.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('tc:theme');if(t)d.dataset.theme=t}catch(e){}})();</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script type="module" src="js/portal.js"></script>
+</head>
+<body data-whatsapp="off">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header data-layout="header"></header>
+  <main id="contenido">
+    <section class="page-hero portal-hero" aria-labelledby="page-title">
+      <div class="container page-hero__inner">
+        <p class="label"><span class="num">06</span> <span data-portal-kicker>Portal de clientes</span></p>
+        <h1 id="page-title" class="title-xl" data-portal-title>Seguí tu obra.</h1>
+        <p class="lead" data-portal-lead>Avance, fotos, documentos, hitos y mensajes con el estudio, en un solo lugar.</p>
+      </div>
+    </section>
+
+    <!-- LOGIN -->
+    <section class="section section--tight" aria-label="Ingreso" data-portal-login>
+      <div class="container login-grid">
+        <form class="login-card" novalidate data-login-form>
+          <p class="label"><span class="num">01</span> Ingresá con tu usuario</p>
+          <div class="field">
+            <label class="field__label" for="l-user">Usuario</label>
+            <input class="field__input" id="l-user" name="usuario" type="text" autocomplete="username" autocapitalize="none" required maxlength="40">
+          </div>
+          <div class="field">
+            <label class="field__label" for="l-pass">Contraseña</label>
+            <input class="field__input" id="l-pass" name="clave" type="password" autocomplete="current-password" required maxlength="60">
+          </div>
+          <p class="field__error" role="alert" data-login-error></p>
+          <button class="btn btn--block" type="submit">Ingresar <span class="btn__arrow" aria-hidden="true">→</span></button>
+          <div class="demo-box">
+            <span class="tag tag--demo">Modo demo</span>
+            <p>Usuario <strong>cliente</strong> · contraseña <strong>goleta2026</strong></p>
+            <button class="link-line" type="button" data-login-fill>Completar datos de demo</button>
+          </div>
+        </form>
+        <div class="login-aside">
+          <ul class="login-features" role="list">
+            <li><span class="num">01</span> Avance por etapas</li>
+            <li><span class="num">02</span> Fotos de obra por fecha</li>
+            <li><span class="num">03</span> Planos y documentos</li>
+            <li><span class="num">04</span> Próximos hitos</li>
+            <li><span class="num">05</span> Estado de honorarios</li>
+            <li><span class="num">06</span> Mensajes con el estudio</li>
+          </ul>
+          <p class="demo-note">Login simulado para la demo. La versión real requiere backend con autenticación.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <div class="portal" hidden data-portal>
+      <section class="section section--tight" aria-labelledby="avance-title">
+        <div class="container portal__grid">
+          <article class="p-card p-card--wide p-progress">
+            <div class="p-card__head">
+              <h2 id="avance-title" class="p-card__title">Avance de obra</h2>
+              <span class="tag tag--live" data-etapa-tag></span>
+            </div>
+            <p class="p-progress__value"><span data-avance>0</span><small>%</small></p>
+            <ol class="stages" role="list" data-stages></ol>
+            <dl class="facts" data-facts></dl>
+          </article>
+
+          <article class="p-card">
+            <div class="p-card__head"><h2 class="p-card__title">Próximos hitos</h2></div>
+            <ol class="hitos" role="list" data-hitos></ol>
+          </article>
+
+          <article class="p-card">
+            <div class="p-card__head"><h2 class="p-card__title">Documentos</h2></div>
+            <ul class="docs" role="list" data-docs></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--tight section--alt" aria-labelledby="fotos-title">
+        <div class="container">
+          <div class="p-section-head">
+            <h2 id="fotos-title" class="title-md">Fotos de avance</h2>
+            <span class="label" data-fotos-count></span>
+          </div>
+          <div class="photo-timeline" data-fotos></div>
+        </div>
+      </section>
+
+      <section class="section section--tight" aria-label="Honorarios y mensajes">
+        <div class="container portal__grid portal__grid--2">
+          <article class="p-card">
+            <div class="p-card__head"><h2 class="p-card__title">Honorarios</h2><span class="label" data-fees-total></span></div>
+            <div class="fees-bar" aria-hidden="true"><span data-fees-bar></span></div>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead><tr><th scope="col">Concepto</th><th scope="col">Vence</th><th scope="col">Monto</th><th scope="col">Estado</th></tr></thead>
+                <tbody data-fees></tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="p-card chat">
+            <div class="p-card__head"><h2 class="p-card__title">Mensajes con el estudio</h2></div>
+            <ol class="chat__list" role="list" aria-live="polite" data-messages></ol>
+            <form class="chat__form" novalidate data-message-form>
+              <label class="visually-hidden" for="m-text">Escribí un mensaje</label>
+              <textarea class="field__input" id="m-text" name="texto" rows="2" maxlength="600" placeholder="Escribí un mensaje…" required></textarea>
+              <button class="btn btn--accent btn--sm" type="submit">Enviar</button>
+            </form>
+          </article>
+        </div>
+      </section>
+
+      <div class="container portal__foot">
+        <p class="demo-note">Datos simulados · los cambios del panel del estudio se reflejan acá</p>
+        <button class="btn btn--ghost btn--sm" type="button" data-logout>Cerrar sesión</button>
+      </div>
+    </div>
+  </main>
+
+  <dialog class="lightbox" aria-label="Foto de avance" data-photo-dialog>
+    <figure class="lightbox__figure">
+      <img src="" alt="" data-photo-img>
+      <figcaption class="lightbox__caption" data-photo-caption></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__close" type="button" aria-label="Cerrar" data-photo-close>✕</button>
+  </dialog>
+
+  <footer data-layout="footer"></footer>
+</body>
+</html>

@@ -80,7 +80,7 @@ Servidor estático en la raíz (los ES modules no funcionan con `file://`):
 ## Estado
 - [x] Etapa 1: tokens, base, componentes, loader, navbar, menú, cursor, transiciones, home.
 - [x] Etapa 2: proyectos (filtros con Flip), ficha con rótulo y lightbox, estudio (carruseles "Conocé a…" + timeline), servicios (diagrama de proceso), contacto (sedes con mapa + formulario validado que guarda en localStorage).
-- [ ] Etapa 3: portal del cliente
+- [x] Etapa 3: portal del cliente (login demo cliente/goleta2026, sesión en sessionStorage; lee la obra con `portalUsuario` desde el store: etapas, fotos, documentos, hitos, honorarios y mensajes).
 - [ ] Etapa 4: panel
 - [ ] Etapa 5: pulido y responsive
 - [ ] Etapa 6: deploy
