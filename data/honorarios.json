@@ -1,0 +1,14 @@
+[
+  { "id": "h-1", "obraId": "obra-goleta", "concepto": "Anteproyecto y proyecto", "monto": 6800000, "vencimiento": "2026-03-10", "estado": "pagado" },
+  { "id": "h-2", "obraId": "obra-goleta", "concepto": "Dirección de obra · cuota 1", "monto": 2400000, "vencimiento": "2026-09-10", "estado": "pagado" },
+  { "id": "h-3", "obraId": "obra-goleta", "concepto": "Dirección de obra · cuota 2", "monto": 2400000, "vencimiento": "2026-12-10", "estado": "pendiente" },
+  { "id": "h-4", "obraId": "obra-goleta", "concepto": "Dirección de obra · cuota 3", "monto": 2400000, "vencimiento": "2027-03-10", "estado": "pendiente" },
+  { "id": "h-5", "obraId": "obra-golf", "concepto": "Proyecto ejecutivo", "monto": 3900000, "vencimiento": "2026-11-05", "estado": "vencido" },
+  { "id": "h-6", "obraId": "obra-golf", "concepto": "Dirección de obra · cuota 1", "monto": 1800000, "vencimiento": "2027-01-05", "estado": "pendiente" },
+  { "id": "h-7", "obraId": "obra-norte", "concepto": "Dirección de obra · cuota 3", "monto": 1500000, "vencimiento": "2026-12-01", "estado": "pagado" },
+  { "id": "h-8", "obraId": "obra-norte", "concepto": "Dirección de obra · cuota 4", "monto": 1500000, "vencimiento": "2026-12-20", "estado": "pendiente" },
+  { "id": "h-9", "obraId": "obra-bosque-2", "concepto": "Gestión de trámite municipal", "monto": 950000, "vencimiento": "2026-11-28", "estado": "vencido" },
+  { "id": "h-10", "obraId": "obra-alberti-2", "concepto": "Anticipo de proyecto", "monto": 800000, "vencimiento": "2026-11-15", "estado": "pagado" },
+  { "id": "h-11", "obraId": "obra-local-centro", "concepto": "Anteproyecto", "monto": 1100000, "vencimiento": "2027-01-15", "estado": "pendiente" },
+  { "id": "h-12", "obraId": "obra-medanos", "concepto": "Cierre de obra", "monto": 1700000, "vencimiento": "2024-11-30", "estado": "pagado" }
+]

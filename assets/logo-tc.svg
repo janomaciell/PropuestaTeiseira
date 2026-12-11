@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" role="img" aria-label="Teisceira + Claverie">
+  <g fill="none" stroke-width="9" stroke-linecap="butt">
+    <path d="M10 15H80M45 15V90" stroke="#FFFFFF"/>
+    <path d="M113 52H150V90" stroke="#B4391C"/>
+    <path d="M150 15A37 37 0 0 0 187 52" stroke="#B4391C"/>
+    <path d="M276.9 25.1A38 38 0 1 0 276.9 78.9" stroke="#FFFFFF"/>
+  </g>
+</svg>

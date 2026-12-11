@@ -1,0 +1,169 @@
+/* ==========================================================
+   Base: reset, tipografía, layout y utilidades
+   ========================================================== */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+* { margin: 0; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: auto;
+}
+
+body {
+  min-height: 100svh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+img, svg, video, iframe { display: block; max-width: 100%; }
+img { height: auto; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+a { color: inherit; text-decoration: none; }
+ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; }
+
+h1, h2, h3, h4 {
+  font-weight: 300;
+  line-height: 1.04;
+  letter-spacing: var(--tracking-tight);
+  text-wrap: balance;
+}
+p { text-wrap: pretty; }
+
+::selection { background: var(--terracota); color: var(--blanco); }
+
+/* Accesibilidad */
+.skip-link {
+  position: fixed;
+  top: var(--space-3);
+  left: var(--space-3);
+  z-index: 1000;
+  padding: var(--space-3) var(--space-4);
+  background: var(--carbon);
+  color: var(--beige);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  transform: translateY(-200%);
+  transition: transform 0.2s;
+}
+.skip-link:focus { transform: none; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.is-dark :focus-visible { outline-color: var(--terracota-light); }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Layout */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--space-9);
+  background: var(--bg);
+  color: var(--fg);
+  overflow: clip;
+}
+.section--alt { background: var(--bg-alt); }
+.section--tight { padding-block: var(--space-8); }
+
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+/* Tipografía utilitaria */
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+.label--accent { color: var(--accent-text); }
+
+.title-xl { font-size: var(--fs-3xl); font-weight: 300; }
+.title-lg { font-size: var(--fs-2xl); font-weight: 300; }
+.title-md { font-size: var(--fs-xl); font-weight: 300; }
+.title-sm { font-size: var(--fs-lg); font-weight: 400; letter-spacing: -0.02em; }
+
+.lead {
+  font-size: var(--fs-lg);
+  font-weight: 300;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+  max-width: 38ch;
+}
+.muted { color: var(--fg-muted); }
+.prose { max-width: 62ch; color: var(--fg-muted); }
+.prose p + p { margin-top: var(--space-4); }
+
+/* Rayita terracota bajo los títulos */
+.rule {
+  display: block;
+  width: 56px;
+  height: 2px;
+  background: var(--accent);
+  margin-block: var(--space-5);
+  transform-origin: left center;
+}
+
+/* Numeración tipo plano */
+.num {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--accent-text);
+}
+
+/* Movimiento reducido: todo aparece sin animación */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Estado inicial de títulos divididos en líneas (lo muestra JS) */
+.js [data-split] { visibility: hidden; }
+.js.reduced-motion [data-split] { visibility: visible; }
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-stopped { overflow: clip; }
+.lenis.lenis-smooth iframe { pointer-events: none; }

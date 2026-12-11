@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Teisceira + Claverie · Estudio de arquitectura en Pinamar y Madariaga</title>
+  <meta name="description" content="Teisceira + Claverie, estudio de arquitectura en Pinamar y General Madariaga. Proyecto, dirección de obra, reformas e interiorismo en la costa atlántica.">
+  <meta name="theme-color" content="#333333">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Teisceira + Claverie · Arquitectura hecha para habitar">
+  <meta property="og:description" content="Estudio de arquitectura en Pinamar y General Madariaga. Proyecto, dirección de obra, reformas e interiorismo.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('tc:theme');if(t)d.dataset.theme=t;if(sessionStorage.getItem('tc:loaded')||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('no-loader')}catch(e){}})();</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script type="module" src="js/home.js"></script>
+</head>
+<body data-nav="dark">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="loader" role="status" aria-label="Cargando Teisceira + Claverie">
+    <div class="loader__inner">
+      <svg class="loader__mark" viewBox="0 0 300 100" aria-hidden="true">
+        <path class="tc" d="M10 15H80M45 15V90"/>
+        <path class="plus" pathLength="1" d="M113 52H150V90"/>
+        <path class="plus" pathLength="1" d="M150 15A37 37 0 0 0 187 52"/>
+        <path class="tc" d="M276.9 25.1A38 38 0 1 0 276.9 78.9"/>
+      </svg>
+      <div class="loader__meta"><span>Arquitectura hecha para habitar</span><span class="loader__count">000</span></div>
+    </div>
+  </div>
+
+  <header data-layout="header"></header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero is-dark" aria-labelledby="hero-title">
+      <svg class="motif motif--br" viewBox="0 0 200 200" aria-hidden="true"><path pathLength="1" d="M0 100H100V200"/><path pathLength="1" d="M100 0A100 100 0 0 0 200 100"/></svg>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="label label--accent" data-reveal="fade">Estudio de arquitectura · Pinamar / Madariaga</p>
+          <h1 id="hero-title" class="title-xl hero__title" data-split="now">Arquitectura hecha para habitar.</h1>
+          <p class="lead hero__lead" data-reveal="fade" data-delay="0.35">Proyectamos, dirigimos y construimos casas en la costa atlántica. Desde la primera idea hasta su concreción.</p>
+          <div class="hero__ctas" data-reveal="fade" data-delay="0.5">
+            <a class="btn btn--accent" href="proyectos.html">Ver proyectos <span class="btn__arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="contacto.html">Hablemos</a>
+          </div>
+        </div>
+        <figure class="hero__media">
+          <div class="media media--parallax hero__img" data-reveal="clip" data-parallax data-delay="0.15">
+            <img src="assets/img/goleta-hercules-frame.webp" width="540" height="960" alt="Obra de Goleta Hércules en Pinamar: estructura de hormigón en construcción entre pinos" fetchpriority="high">
+          </div>
+          <figcaption class="hero__caption">
+            <span class="tag tag--live">En obra</span>
+            <span class="coords">Goleta Hércules · Pinamar · 37°06′S 56°51′O</span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="container hero__foot">
+        <span class="label">Deslizá ↓</span>
+        <span class="coords">Pinamar 37°06′S 56°51′O — Madariaga 37°00′S 57°08′O</span>
+      </div>
+    </section>
+
+    <!-- SOMOS -->
+    <section class="section about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__copy">
+          <p class="label"><span class="num">01</span> Conocé el estudio</p>
+          <h2 id="about-title" class="title-lg" data-split>Somos Teisceira&nbsp;+&nbsp;Claverie.</h2>
+          <span class="rule" aria-hidden="true"></span>
+          <div class="prose" data-reveal="fade">
+            <p>La sociedad nace en 2020 de la decisión de unir experiencias, conocimientos y miradas sobre la arquitectura.</p>
+            <p>Guillermo se ocupa de la gestión y la construcción; Agustina, del diseño. La obra la dirigimos juntos, desde la primera idea hasta su concreción.</p>
+          </div>
+          <a class="link-line about__link" href="estudio.html" data-reveal="fade">Conocé el estudio <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="about__media">
+          <div class="media media--parallax" data-reveal="clip" data-parallax>
+            <img src="assets/img/socios-teisceira-claverie.webp" width="1200" height="1200" loading="lazy" alt="Agustina Claverie de pie y Guillermo Teisceira sentado en la oficina del estudio, frente a una biblioteca con maquetas">
+          </div>
+          <figcaption class="coords">Agustina Claverie · Guillermo Teisceira</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="section is-dark numbers" aria-labelledby="numbers-title">
+      <svg class="motif motif--tr" viewBox="0 0 200 200" aria-hidden="true"><path pathLength="1" d="M0 100H100V200"/><path pathLength="1" d="M100 0A100 100 0 0 0 200 100"/></svg>
+      <div class="container">
+        <p class="label label--accent"><span class="num">02</span> Trayectoria</p>
+        <h2 id="numbers-title" class="visually-hidden">Trayectoria en números</h2>
+        <ul class="numbers__list" role="list">
+          <li class="numbers__item">
+            <p class="numbers__value">+<span data-count="30">30</span></p>
+            <p class="numbers__label">años de trayectoria de Guillermo, recibido en la UBA</p>
+          </li>
+          <li class="numbers__item">
+            <p class="numbers__value">+<span data-count="100">100</span></p>
+            <p class="numbers__label">viviendas proyectadas y construidas en la zona</p>
+          </li>
+          <li class="numbers__item">
+            <p class="numbers__value"><span data-count="2">2</span></p>
+            <p class="numbers__label">sedes: Pinamar y General Madariaga</p>
+          </li>
+          <li class="numbers__item">
+            <p class="numbers__value"><span data-count="5">5</span></p>
+            <p class="numbers__label">localidades: Madariaga, Pinamar, Cariló, Villa Robles y Costa Esmeralda</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- OBRAS DESTACADAS (scroll horizontal pinneado) -->
+    <section class="works" aria-labelledby="works-title">
+      <div class="works__pin">
+        <div class="container works__head">
+          <div>
+            <p class="label"><span class="num">03</span> Obras</p>
+            <h2 id="works-title" class="title-lg" data-split>Obras destacadas</h2>
+          </div>
+          <span class="label works__hint">Deslizá →</span>
+        </div>
+        <div class="works__viewport">
+          <ul class="works__track" role="list" data-works-track></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section section--alt services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="label"><span class="num">04</span> Servicios</p>
+          <h2 id="services-title" class="title-lg" data-split>Todo el proceso, en un mismo equipo.</h2>
+          <span class="rule" aria-hidden="true"></span>
+        </div>
+        <ol class="service-list" role="list">
+          <li class="service-row" data-reveal="fade"><span class="num">01</span><h3 class="title-sm">Proyecto</h3><p class="muted">Anteproyecto, proyecto ejecutivo y documentación completa.</p></li>
+          <li class="service-row" data-reveal="fade"><span class="num">02</span><h3 class="title-sm">Dirección de obra</h3><p class="muted">Presencia en obra, control de calidad, plazos y costos.</p></li>
+          <li class="service-row" data-reveal="fade"><span class="num">03</span><h3 class="title-sm">Reformas</h3><p class="muted">Ampliaciones y reformas integrales de viviendas y locales.</p></li>
+          <li class="service-row" data-reveal="fade"><span class="num">04</span><h3 class="title-sm">Interiorismo</h3><p class="muted">Materiales, iluminación y equipamiento a medida.</p></li>
+          <li class="service-row" data-reveal="fade"><span class="num">05</span><h3 class="title-sm">Trámites municipales</h3><p class="muted">Permisos, planos municipales y final de obra en Pinamar y Madariaga.</p></li>
+        </ol>
+        <a class="btn btn--ghost services__cta" href="servicios.html">Ver servicios <span class="btn__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section class="section is-dark process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="label label--accent"><span class="num">05</span> Proceso</p>
+          <h2 id="process-title" class="title-lg" data-split>De la primera idea a la entrega de llaves.</h2>
+        </div>
+        <ol class="process__steps" role="list" data-process>
+          <li class="process__step"><span class="process__dot" aria-hidden="true"></span><span class="num">01</span><h3 class="title-sm">Primera reunión</h3><p class="muted">Conocemos el lote, el programa y el presupuesto.</p></li>
+          <li class="process__step"><span class="process__dot" aria-hidden="true"></span><span class="num">02</span><h3 class="title-sm">Anteproyecto</h3><p class="muted">Ideas, croquis y una primera imagen de la casa.</p></li>
+          <li class="process__step"><span class="process__dot" aria-hidden="true"></span><span class="num">03</span><h3 class="title-sm">Proyecto y trámites</h3><p class="muted">Documentación ejecutiva y permisos municipales.</p></li>
+          <li class="process__step"><span class="process__dot" aria-hidden="true"></span><span class="num">04</span><h3 class="title-sm">Obra</h3><p class="muted">Construcción y dirección, con seguimiento online.</p></li>
+          <li class="process__step"><span class="process__dot" aria-hidden="true"></span><span class="num">05</span><h3 class="title-sm">Entrega</h3><p class="muted">Final de obra y acompañamiento posterior.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SEDES -->
+    <section class="section sedes" aria-labelledby="sedes-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="label"><span class="num">06</span> Sedes</p>
+          <h2 id="sedes-title" class="title-lg" data-split>Dos sedes, una misma forma de trabajar.</h2>
+        </div>
+        <div class="sedes__grid" data-sedes></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section is-dark cta" aria-labelledby="cta-title">
+      <svg class="motif motif--bl" viewBox="0 0 200 200" aria-hidden="true"><path pathLength="1" d="M0 100H100V200"/><path pathLength="1" d="M100 0A100 100 0 0 0 200 100"/></svg>
+      <div class="container cta__inner">
+        <p class="label label--accent">¿Tenés un lote o una idea?</p>
+        <h2 id="cta-title" class="title-xl" data-split>Hablemos de tu casa.</h2>
+        <div class="hero__ctas" data-reveal="fade">
+          <a class="btn btn--accent" href="contacto.html">Escribinos <span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="portal.html">Soy cliente</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-layout="footer"></footer>
+</body>
+</html>

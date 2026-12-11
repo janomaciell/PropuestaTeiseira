@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 948 >>
+stream
+0.2 0.2 0.2 RG 1 w
+30 30 782 535 re S
+0.5 w 560 30 252 90 re S 560 75 m 812 75 l S 686 30 m 686 75 l S
+BT /F1 9 Tf 570 105 Td (TEISCEIRA + CLAVERIE - ARQUITECTURA) Tj ET
+BT /F1 12 Tf 570 85 Td (PLANTA ALTA) Tj ET
+BT /F1 8 Tf 570 50 Td (ESC 1:100 - DOCUMENTO DE EJEMPLO) Tj ET
+BT /F1 8 Tf 696 50 Td (GOLETA HERCULES - PINAMAR) Tj ET
+2.5 w 0.2 0.2 0.2 RG 90 160 440 330 re S
+1 w
+90 160 200 170 re S
+BT /F1 9 Tf 98 314 Td (SUITE PRINCIPAL) Tj ET
+290 160 120 170 re S
+BT /F1 9 Tf 298 314 Td (BANO) Tj ET
+410 160 120 170 re S
+BT /F1 9 Tf 418 314 Td (VESTIDOR) Tj ET
+90 330 150 160 re S
+BT /F1 9 Tf 98 474 Td (DORMITORIO 2) Tj ET
+240 330 140 160 re S
+BT /F1 9 Tf 248 474 Td (DORMITORIO 3) Tj ET
+380 330 150 160 re S
+BT /F1 9 Tf 388 474 Td (BANO 2) Tj ET
+0.706 0.224 0.11 RG 1.5 w 560 400 m 620 400 l 620 460 l S 620 520 m 620 487 647 460 680 460 c S
+BT /F1 7 Tf 90 140 Td (Plano de ejemplo generado para la demo. Reemplazar por documentacion real.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001240 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1308
+%%EOF

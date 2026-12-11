@@ -1,0 +1,212 @@
+[
+  {
+    "id": "goleta-hercules",
+    "titulo": "Goleta Hércules",
+    "localidad": "Pinamar",
+    "ubicacion": "Pinamar, Buenos Aires",
+    "tipologia": "Vivienda",
+    "estado": "En obra",
+    "anio": "2026",
+    "m2": 600,
+    "plantas": "2",
+    "estructura": "Hormigón armado",
+    "resumen": "Casa de más de 600 m² en dos plantas, entre los pinos de Pinamar.",
+    "texto": [
+      "Goleta Hércules es una vivienda de más de 600 m² desarrollada en dos plantas, en la ciudad de Pinamar. Hoy la obra está en plena etapa de estructura: losas, vigas y tabiques de hormigón que empiezan a definir los espacios entre los pinos.",
+      "El estudio acompaña el proyecto desde la primera idea hasta su concreción, con presencia en obra y seguimiento de cada etapa. Es el proyecto que venimos trabajando hace meses y el que mejor muestra nuestra forma de hacer: diseño, gestión y construcción en un mismo equipo."
+    ],
+    "portada": "assets/img/goleta-hercules-frame.webp",
+    "portadaAlt": "Obra de Goleta Hércules en Pinamar: losa con hierros, obreros trabajando y pinos de fondo bajo un cielo nublado",
+    "galeria": [
+      { "src": "assets/img/goleta-hercules-obra.webp", "alt": "Armado de hierros de la losa de Goleta Hércules con encofrados y obreros" },
+      { "src": "assets/img/goleta-hercules-frame.webp", "alt": "Vista general de la obra de Goleta Hércules rodeada de pinos" }
+    ],
+    "demo": false,
+    "publicado": true,
+    "destacado": true
+  },
+  {
+    "id": "casa-medanos",
+    "titulo": "Casa Médanos",
+    "localidad": "Pinamar",
+    "ubicacion": "Pinamar Norte, Buenos Aires",
+    "tipologia": "Vivienda",
+    "estado": "Finalizada",
+    "anio": "2024",
+    "m2": 240,
+    "plantas": "2",
+    "estructura": "Hormigón y madera",
+    "resumen": "Volúmenes de hormigón y madera apoyados sobre el médano.",
+    "texto": [
+      "Proyecto de ejemplo para la demo. Una casa de dos plantas que se acomoda a la pendiente del médano, con un basamento de hormigón y un volumen superior revestido en madera.",
+      "Las aberturas se orientan al norte y la galería funciona como un filtro entre el bosque y los espacios de estar."
+    ],
+    "portada": "https://images.unsplash.com/photo-1698994705178-d244d73ea573",
+    "portadaAlt": "Casa contemporánea de hormigón y madera sobre una ladera con árboles y rocas",
+    "galeria": [
+      { "src": "https://images.unsplash.com/photo-1768833684010-e2bfbcb57eec", "alt": "Interior con techo de hormigón visto y carpinterías de madera" },
+      { "src": "https://images.unsplash.com/photo-1632277113842-4db3981cea58", "alt": "Médano de arena con pastos costeros" },
+      { "src": "https://images.unsplash.com/photo-1646547329078-924f043c9463", "alt": "Escalera helicoidal de madera y hormigón vista desde abajo" }
+    ],
+    "demo": true,
+    "publicado": true,
+    "destacado": true
+  },
+  {
+    "id": "casa-del-bosque",
+    "titulo": "Casa del Bosque",
+    "localidad": "Cariló",
+    "ubicacion": "Cariló, Buenos Aires",
+    "tipologia": "Vivienda",
+    "estado": "Finalizada",
+    "anio": "2023",
+    "m2": 310,
+    "plantas": "2",
+    "estructura": "Hormigón armado",
+    "resumen": "Grandes paños vidriados que traen el bosque adentro.",
+    "texto": [
+      "Proyecto de ejemplo para la demo. La casa se implanta respetando los árboles existentes del lote y abre sus ambientes principales hacia el bosque.",
+      "Materiales nobles y de bajo mantenimiento, pensados para el clima de la costa."
+    ],
+    "portada": "https://images.unsplash.com/photo-1780211662668-5f3311237b07",
+    "portadaAlt": "Casa contemporánea con grandes ventanales enmarcada por pinos altos",
+    "galeria": [
+      { "src": "https://images.unsplash.com/photo-1778731525593-5d14356f3dba", "alt": "Dormitorio con ventanales de piso a techo que miran al bosque" },
+      { "src": "https://images.unsplash.com/photo-1518107784960-eb57c673a7ba", "alt": "Casa de tonos marrones rodeada de árboles" },
+      { "src": "https://images.unsplash.com/photo-1587487698423-16ab1fc388b0", "alt": "Casa de madera con vegetación alrededor" }
+    ],
+    "demo": true,
+    "publicado": true,
+    "destacado": true
+  },
+  {
+    "id": "casa-golf",
+    "titulo": "Casa Golf",
+    "localidad": "Costa Esmeralda",
+    "ubicacion": "Costa Esmeralda, Buenos Aires",
+    "tipologia": "Vivienda",
+    "estado": "En obra",
+    "anio": "2026",
+    "m2": 220,
+    "plantas": "1",
+    "estructura": "Hormigón visto",
+    "resumen": "Una planta, hormigón visto y un patio central.",
+    "texto": [
+      "Proyecto de ejemplo para la demo. Vivienda en una sola planta organizada alrededor de un patio, con muros de hormigón visto que dan privacidad hacia la calle.",
+      "Actualmente en etapa de obra gruesa."
+    ],
+    "portada": "https://images.unsplash.com/photo-1730170787463-53a7074137fa",
+    "portadaAlt": "Volumen de hormigón con escalinata y vegetación en el acceso",
+    "galeria": [
+      { "src": "https://images.unsplash.com/photo-1625390711106-3728815ebcd9", "alt": "Fachada de hormigón gris a la luz del día" },
+      { "src": "https://images.unsplash.com/photo-1549791084-5f78368b208b", "alt": "Volúmenes blancos de hormigón contra el cielo azul" }
+    ],
+    "demo": true,
+    "publicado": true,
+    "destacado": true
+  },
+  {
+    "id": "reforma-alberti",
+    "titulo": "Reforma Alberti",
+    "localidad": "General Madariaga",
+    "ubicacion": "General Madariaga, Buenos Aires",
+    "tipologia": "Reforma",
+    "estado": "Finalizada",
+    "anio": "2024",
+    "m2": 140,
+    "plantas": "1",
+    "estructura": "Existente + ampliación",
+    "resumen": "Reforma integral de una casa de los años 70.",
+    "texto": [
+      "Proyecto de ejemplo para la demo. Reforma integral de cocina, baños y estar, con una pequeña ampliación hacia el fondo del lote.",
+      "Se conservó la estructura original y se renovaron todas las instalaciones."
+    ],
+    "portada": "https://images.unsplash.com/photo-1618832515490-e181c4794a45",
+    "portadaAlt": "Cocina en plena reforma con muebles protegidos con plástico",
+    "galeria": [
+      { "src": "https://images.unsplash.com/photo-1593012671976-1422185230fb", "alt": "Escalera de madera junto a un revestimiento de madera" },
+      { "src": "https://images.unsplash.com/photo-1517581177682-a085bb7ffb15", "alt": "Trabajos de terminación en un ambiente interior con escalera" }
+    ],
+    "demo": true,
+    "publicado": true,
+    "destacado": false
+  },
+  {
+    "id": "local-bunge",
+    "titulo": "Local Av. Bunge",
+    "localidad": "Pinamar",
+    "ubicacion": "Pinamar, Buenos Aires",
+    "tipologia": "Comercial",
+    "estado": "Finalizada",
+    "anio": "2023",
+    "m2": 180,
+    "plantas": "1",
+    "estructura": "Steel frame + madera",
+    "resumen": "Un local comercial cálido, de madera y luz natural.",
+    "texto": [
+      "Proyecto de ejemplo para la demo. Diseño interior y fachada de un local comercial, con mobiliario a medida en madera.",
+      "La vidriera se retira de la línea municipal para generar una pequeña expansión cubierta."
+    ],
+    "portada": "https://images.unsplash.com/photo-1554743096-a4afca389293",
+    "portadaAlt": "Mesa de madera con libros y revistas en un local de diseño",
+    "galeria": [
+      { "src": "https://images.unsplash.com/photo-1604326531570-2689ea7ae287", "alt": "Personas sentadas en un espacio comercial con mobiliario de madera" },
+      { "src": "https://images.unsplash.com/photo-1755884931500-5f1d5e42f834", "alt": "Rincón con sillas tejidas y estantes decorativos" }
+    ],
+    "demo": true,
+    "publicado": true,
+    "destacado": true
+  },
+  {
+    "id": "interior-costa",
+    "titulo": "Interior Costa",
+    "localidad": "Costa Esmeralda",
+    "ubicacion": "Costa Esmeralda, Buenos Aires",
+    "tipologia": "Interiorismo",
+    "estado": "Finalizada",
+    "anio": "2025",
+    "m2": 160,
+    "plantas": "1",
+    "estructura": "—",
+    "resumen": "Madera natural, luz cálida y equipamiento a medida.",
+    "texto": [
+      "Proyecto de ejemplo para la demo. Interiorismo completo de una casa de veraneo: selección de materiales, iluminación y muebles a medida.",
+      "Una paleta corta de madera, lino y hormigón alisado."
+    ],
+    "portada": "https://images.unsplash.com/photo-1755884932029-c26586a7b06a",
+    "portadaAlt": "Comedor cálido con mesa de madera natural y lámparas colgantes tejidas",
+    "galeria": [
+      { "src": "https://images.unsplash.com/photo-1635587780815-b0fca0fceb79", "alt": "Mesa de madera con cuenco y jarrón" },
+      { "src": "https://images.unsplash.com/photo-1691247745529-729ce4906380", "alt": "Ambiente con piso y paredes de hormigón" }
+    ],
+    "demo": true,
+    "publicado": true,
+    "destacado": false
+  },
+  {
+    "id": "casa-villa-robles",
+    "titulo": "Casa Villa Robles",
+    "localidad": "General Madariaga",
+    "ubicacion": "Villa Robles, General Madariaga",
+    "tipologia": "Vivienda",
+    "estado": "Finalizada",
+    "anio": "2022",
+    "m2": 190,
+    "plantas": "1",
+    "estructura": "Mampostería + madera",
+    "resumen": "Casa de campo de una planta con galería perimetral.",
+    "texto": [
+      "Proyecto de ejemplo para la demo. Vivienda de una planta con galería perimetral que protege del sol y del viento.",
+      "Techos de madera a la vista y aberturas generosas hacia el parque."
+    ],
+    "portada": "https://images.unsplash.com/photo-1605018075968-b014b8d2e487",
+    "portadaAlt": "Casa de madera rodeada de árboles verdes",
+    "galeria": [
+      { "src": "https://images.unsplash.com/photo-1583723136127-f76c737ffc91", "alt": "Pastos sobre arena en la zona costera" },
+      { "src": "https://images.unsplash.com/photo-1587487698423-16ab1fc388b0", "alt": "Casa de madera con plantas alrededor" }
+    ],
+    "demo": true,
+    "publicado": true,
+    "destacado": false
+  }
+]
