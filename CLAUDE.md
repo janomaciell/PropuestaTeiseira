@@ -83,7 +83,14 @@ Servidor estático en la raíz (los ES modules no funcionan con `file://`):
 - [x] Etapa 3: portal del cliente (login demo cliente/goleta2026, sesión en sessionStorage; lee la obra con `portalUsuario` desde el store: etapas, fotos, documentos, hitos, honorarios y mensajes).
 - [x] Etapa 4: panel (/panel, login demo estudio/tc2026, router por hash, filtro global por sede): dashboard con KPIs y gráfico SVG, CRUD de obras con fotos comprimidas a dataURL y mensajes (se ven en el portal), kanban de consultas con drag por Pointer Events + selector accesible, portfolio (publicar/destacar/ordenar), agenda semanal, honorarios, "Restablecer demo".
 - [x] Etapa 5: pulido responsive (390/768/1440 + oscuro). Tabla de honorarios en tarjetas en celular, filas de obras apiladas, KPI de montos sin desborde, pasos del proceso con contraste AA. Lighthouse móvil local (home): 90 / 96+ / 100 / 100.
-- [ ] Etapa 6: deploy
+- [x] README.md (demo, real vs simulado, requisitos de seguridad) y vercel.json (cabeceras de seguridad, caché de assets).
+- [ ] Etapa 6: deploy. Pendiente, lo hace el dueño de la cuenta de Vercel:
+  `npx vercel login` y después `npx vercel deploy --prod` desde la raíz (sin build, preset "Other"),
+  o subir el repo a GitHub e importarlo en Vercel.
 
 ## Próximos pasos
-Ver la sección "Estado".
+1. Deploy en Vercel y pasar el link (y un QR) al estudio.
+2. Con la URL final: hacer absolutos `og:image` y `og:url` en todas las páginas.
+3. Validar con el estudio: año de inicio (2019 vs 2020), WhatsApp, mail, bio de Agustina, fotos reales para reemplazar Unsplash.
+4. Para producción (ver README): backend con autenticación, aislamiento por cliente, archivos privados con URLs firmadas,
+   rate limiting, backups, CMS o panel conectado a base de datos, dominio propio, analytics y política de privacidad.
