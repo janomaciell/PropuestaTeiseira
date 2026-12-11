@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Proyecto · Teisceira + Claverie</title>
+  <meta name="description" content="Ficha de obra de Teisceira + Claverie: datos técnicos, galería y memoria del proyecto.">
+  <meta name="theme-color" content="#333333">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Proyecto · Teisceira + Claverie">
+  <meta property="og:description" content="Ficha de obra de Teisceira + Claverie: datos técnicos, galería y memoria del proyecto.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('tc:theme');if(t)d.dataset.theme=t}catch(e){}})();</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script type="module" src="js/proyecto.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header data-layout="header"></header>
+  <main id="contenido">
+    <article data-project>
+      <header class="page-hero project-hero">
+        <div class="container page-hero__inner">
+          <p class="label"><a class="link-line" href="proyectos.html">← Proyectos</a> <span class="num" data-field="index"></span></p>
+          <h1 class="title-xl" data-split="now" data-field="titulo">Proyecto</h1>
+          <p class="lead" data-reveal="fade" data-delay="0.3" data-field="resumen"></p>
+        </div>
+      </header>
+      <div class="container">
+        <figure class="project-cover">
+          <div class="media media--parallax" data-reveal="clip" data-parallax data-field="portada"></div>
+        </figure>
+      </div>
+      <section class="section project-body" aria-label="Datos y memoria">
+        <div class="container project-body__grid">
+          <table class="rotulo" data-reveal="fade" data-field="rotulo">
+            <caption>Rótulo · Hoja <span data-field="hoja"></span></caption>
+            <tbody></tbody>
+          </table>
+          <div class="project-text">
+            <p class="label"><span class="num">—</span> Memoria</p>
+            <span class="rule" aria-hidden="true"></span>
+            <div class="prose" data-reveal="fade" data-field="texto"></div>
+            <p class="demo-note" data-field="demo" hidden>Proyecto de ejemplo · reemplazar por obra real</p>
+          </div>
+        </div>
+      </section>
+      <section class="section section--tight project-gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="label"><span class="num">—</span> Galería</p>
+            <h2 id="gallery-title" class="title-md" data-split>Imágenes del proyecto</h2>
+          </div>
+          <ul class="gallery" role="list" data-gallery></ul>
+        </div>
+      </section>
+      <nav class="next-project is-dark" aria-label="Siguiente proyecto" data-next></nav>
+    </article>
+  </main>
+
+  <dialog class="lightbox" aria-label="Galería de imágenes" data-lightbox>
+    <figure class="lightbox__figure">
+      <img src="" alt="" data-lightbox-img>
+      <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__close" type="button" aria-label="Cerrar" data-lightbox-close>✕</button>
+    <button class="lightbox__btn lightbox__prev" type="button" aria-label="Imagen anterior" data-lightbox-prev>←</button>
+    <button class="lightbox__btn lightbox__next" type="button" aria-label="Imagen siguiente" data-lightbox-next>→</button>
+  </dialog>
+
+  <footer data-layout="footer"></footer>
+</body>
+</html>

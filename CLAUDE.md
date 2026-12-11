@@ -79,7 +79,7 @@ Servidor estático en la raíz (los ES modules no funcionan con `file://`):
 
 ## Estado
 - [x] Etapa 1: tokens, base, componentes, loader, navbar, menú, cursor, transiciones, home.
-- [ ] Etapa 2: páginas públicas
+- [x] Etapa 2: proyectos (filtros con Flip), ficha con rótulo y lightbox, estudio (carruseles "Conocé a…" + timeline), servicios (diagrama de proceso), contacto (sedes con mapa + formulario validado que guarda en localStorage).
 - [ ] Etapa 3: portal del cliente
 - [ ] Etapa 4: panel
 - [ ] Etapa 5: pulido y responsive

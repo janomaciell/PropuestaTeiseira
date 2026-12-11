@@ -27,6 +27,7 @@ body {
   transition: background-color 0.4s ease, color 0.4s ease;
 }
 
+[hidden] { display: none !important; }
 img, svg, video, iframe { display: block; max-width: 100%; }
 img { height: auto; }
 button, input, select, textarea { font: inherit; color: inherit; }

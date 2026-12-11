@@ -16,6 +16,7 @@
       "El estudio acompaña el proyecto desde la primera idea hasta su concreción, con presencia en obra y seguimiento de cada etapa. Es el proyecto que venimos trabajando hace meses y el que mejor muestra nuestra forma de hacer: diseño, gestión y construcción en un mismo equipo."
     ],
     "portada": "assets/img/goleta-hercules-frame.webp",
+    "portadaVertical": true,
     "portadaAlt": "Obra de Goleta Hércules en Pinamar: losa con hierros, obreros trabajando y pinos de fondo bajo un cielo nublado",
     "galeria": [
       { "src": "assets/img/goleta-hercules-obra.webp", "alt": "Armado de hierros de la losa de Goleta Hércules con encofrados y obreros" },
